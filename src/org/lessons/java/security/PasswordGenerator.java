@@ -5,18 +5,38 @@ import java.util.Scanner;
 public class PasswordGenerator {
     public static void main(String[] args){
         
-        String nome = "Pinco";
-        String cognome = "Pallo";
-        String colorePreferito = "magenta";
-        int dataDiNascita = 12+05+1994;
+        String firstName;
+        String lastName;
+        String favColor;
+        int birthDay;
+        int birtMonth;
+        int birthYear;
 
+       
 
-        Scanner in = new Scanner(System.in);
+        Scanner input = new Scanner(System.in);
+        System.out.println("Inserisci il tuo nome:");
+        firstName = input.nextLine();
+        System.out.println("Inserisci il tuo cognome:");
+        lastName = input.nextLine();
+        System.out.println("Inserisci il tuo colore preferito:");
+        favColor = input.nextLine();
+        
+        //System.out.println("La password generata è:" + firstName + "-" + lastName + "-" + favColor);
+        
+        System.out.println("Inserisci il giorno della tua data di nascita:");
+        birthDay = input.nextInt();
+        //System.out.println(birthDay);
+        System.out.println("Inserisci il mese della tua data di nascita:");
+        birtMonth = input.nextInt();
+        //System.out.println(birtMonth);
+        System.out.println("Inserisci l'anno della tua data di nascita:");
+        birthYear = input.nextInt();
+        //System.out.println(birthYear);
 
-        System.out.println("La password generata è:" + nome + "-" + cognome + "-" + colorePreferito + "-" + dataDiNascita);
+        int sumDate = birthDay + birtMonth + birthYear;
 
-
-
+        System.out.println("La password generata è:" + firstName + "-" + lastName + "-" + favColor + "-" + sumDate);
 
     }
 }
